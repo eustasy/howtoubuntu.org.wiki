@@ -11,7 +11,7 @@
 
 
 ### Includes
-- Include an SVG: `{{ include icons/ubuntu-release-support-cycle.svg.html }}`
+- Include an SVG: `{% include icons/ubuntu-release-support-cycle.svg.html %}`
 
 ### Indexes
 
