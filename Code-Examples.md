@@ -12,6 +12,7 @@
 
 ### Includes
 - Include an SVG: `{% include icons/ubuntu-release-support-cycle.svg.html %}`
+- Include a nice date: `{% include date.html date=release.released %}`
 
 ### Indexes
 
